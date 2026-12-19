@@ -1,0 +1,42 @@
+# ToolJet Calculator Embed Kit — Free Embeddable Calculators for WordPress & Any Website
+
+Embed specialist calculators on your site with one shortcode or iframe. No account, no API key, no cookies in the embed, lazy-loaded and responsive.
+
+**Live demo / full calculators:** https://tooljethub.com/ — 200 free calculators across paid ads, e-commerce, SaaS, business finance, SEO, social media, agency, real estate, health, and maths.
+
+## Why this exists
+Generic embed libraries cover mortgage, BMI, and tip calculators. Site owners in ads, e-commerce, SaaS, and agency work need specialist calculators — ROAS, break-even ROAS, CPM/CPC/CTR, CPA/CPL, ad budget, profit margin, fees, LTV, churn — with a pre-filled worked example so visitors understand the result immediately. That is the gap this kit fills.
+
+## Works with Muse, Gemini, Claude & other AI tools
+| Tool | Use |
+|---|---|
+| Muse | Read `SKILL.md`, install the embed, audit the host page |
+| Gemini / Gemini CLI | Follow `docs/install.md` step by step |
+| Claude / Claude Code | Use `SKILL.md` as the agent skill |
+| ChatGPT / Codex, Cursor, Windsurf, Muse | Implement the shortcode/iframe from `examples/` |
+| WordPress, Webflow, Framer, Wix, Shopify | Paste the iframe embed; WordPress also gets block + shortcode |
+
+## Quick start (any website)
+```html
+<iframe src="https://tooljethub.com/embed/roas-calculator/" title="ROAS Calculator" loading="lazy" style="width:100%;border:0;min-height:520px" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<p><a href="https://tooljethub.com/paid-ads-tools/roas-calculator/">Open the full ROAS Calculator on ToolJet Hub</a></p>
+```
+> Note: the `/embed/` endpoint is the MVP target in `docs/roadmap.md`; until it ships, link to the full calculator page. Do not iframe a full tool page — it duplicates SEO content and is heavy.
+
+## Quick start (WordPress)
+```
+[tooljet_calculator slug="roas-calculator"]
+```
+See `wordpress/tooljet-calculator-embed.php` (MVP scaffold) and `docs/install.md`.
+
+## Rules
+- One primary keyword = one page. Embeds must not duplicate the full tool page's SEO content; use `noindex` on embed endpoints.
+- Visible FAQ must match FAQ schema exactly. Numbers in defaults, worked example, and FAQ must agree.
+- Attribution link stays visible and honest. No fake ratings, no "offers price 0" schema.
+- English only, professional text, mobile-first, no overlapping elements.
+
+## Status
+MVP scaffold (2026-12-19): README, install guide, roadmap, agent skill, embed examples, WordPress shortcode scaffold. First release target: 20–30 embed-intent calculators, then expand by observed demand. No ranking, traffic, or income guarantee.
+
+## Licence
+MIT — see `LICENSE`.
