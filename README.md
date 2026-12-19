@@ -2,7 +2,9 @@
 
 Embed specialist calculators on your site with one shortcode or iframe. No account, no API key, no cookies in the embed, lazy-loaded and responsive.
 
-**Live demo / full calculators:** https://tooljethub.com/ — 200 free calculators across paid ads, e-commerce, SaaS, business finance, SEO, social media, agency, real estate, health, and maths.
+**Live demo / full calculators:** https://tooljethub.com/ — 200+ free calculators across paid ads, e-commerce, SaaS, business finance, SEO, social media, agency, real estate, health, and maths. Widget builder: https://tooljethub.com/calculator-widgets/ — live ROAS embed: https://tooljethub.com/embed/roas-calculator/
+
+Keywords people search for: calculator widget for website, free calculator widget, embeddable calculator, embed calculator on website, calculator embed code, embed calculator wordpress, shopify calculator widget, customizable calculator widget, responsive calculator embed.
 
 ## Why this exists
 Generic embed libraries cover mortgage, BMI, and tip calculators. Site owners in ads, e-commerce, SaaS, and agency work need specialist calculators — ROAS, break-even ROAS, CPM/CPC/CTR, CPA/CPL, ad budget, profit margin, fees, LTV, churn — with a pre-filled worked example so visitors understand the result immediately. That is the gap this kit fills.
@@ -21,13 +23,23 @@ Generic embed libraries cover mortgage, BMI, and tip calculators. Site owners in
 <iframe src="https://tooljethub.com/embed/roas-calculator/" title="ROAS Calculator" loading="lazy" style="width:100%;border:0;min-height:520px" referrerpolicy="no-referrer-when-downgrade"></iframe>
 <p><a href="https://tooljethub.com/paid-ads-tools/roas-calculator/">Open the full ROAS Calculator on ToolJet Hub</a></p>
 ```
-> Note: the `/embed/` endpoint is the MVP target in `docs/roadmap.md`; until it ships, link to the full calculator page. Do not iframe a full tool page — it duplicates SEO content and is heavy.
+> Note: the ROAS `/embed/` endpoint is live (noindex, small visible "Powered by tooljethub.com" attribution); more widgets ship by observed demand — see `docs/roadmap.md`. Do not iframe a full tool page — it duplicates SEO content and is heavy.
 
 ## Quick start (WordPress)
 ```
 [tooljet_calculator slug="roas-calculator"]
 ```
 See `wordpress/tooljet-calculator-embed.php` (MVP scaffold) and `docs/install.md`.
+
+## 34 researched tricks, keywords and agent team rules
+Owner-approved 2026-12-20, researched on Google then YouTube:
+[`docs/embed-kit-34-tricks-agent-team-2026-12-20.md`](docs/embed-kit-34-tricks-agent-team-2026-12-20.md)
+— script + iframe fallback, origin-checked auto-height, lazy-load without
+CLS, accessible iframe, minimal sandbox, framing only on the embed route,
+noindex + canonical, honest Powered-by attribution, oEmbed, per-platform
+blocker guides, builder previews, prefill, privacy-safe analytics, niche
+featured widgets, versioned loader — plus keyword families, the
+agent/subagent division, nonstop work, testing loop and final-report rules.
 
 ## Rules
 - One primary keyword = one page. Embeds must not duplicate the full tool page's SEO content; use `noindex` on embed endpoints.
