@@ -41,6 +41,12 @@ blocker guides, builder previews, prefill, privacy-safe analytics, niche
 featured widgets, versioned loader — plus keyword families, the
 agent/subagent division, nonstop work, testing loop and final-report rules.
 
+## Optional animated demo + performance budget
+[`examples/animated-result-embed.html`](examples/animated-result-embed.html) is an
+opt-in demo page (pinned anime.js count-up, reduced-motion safe). Production
+embeds stay library-free lazy iframes — see
+[`docs/performance-budget.md`](docs/performance-budget.md).
+
 ## Rules
 - One primary keyword = one page. Embeds must not duplicate the full tool page's SEO content; use `noindex` on embed endpoints.
 - Visible FAQ must match FAQ schema exactly. Numbers in defaults, worked example, and FAQ must agree.
